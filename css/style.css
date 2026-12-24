@@ -1,0 +1,62 @@
+/* FeralFelineTTV — Global Styles */
+
+:root {
+    color-scheme: dark;
+
+    /* Brand palette */
+    --bg-primary: #100c17;
+    --bg-secondary: #241534;
+    --border-color: #65369b;
+    --accent-primary: #bc42f5;
+    --accent-secondary: #ed9bed;
+    --text-primary: #f7f0fc;
+    --text-secondary: #b6a0d5;
+
+    /* Typography */
+    --font-body: Arial, Helvetica, sans-serif;
+
+    /* Layout */
+    --max-width: 1440px;
+    --border-radius: 12px;
+    --spacing: 24px;
+}
+
+/* Global reset */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--accent-secondary);
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 4px;
+}
+
+.container {
+    width: 92%;
+    max-width: var(--max-width);
+    margin-inline: auto;
+}
