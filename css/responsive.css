@@ -1,0 +1,129 @@
+
+/* FeralFelineTTV — Responsive Styles */
+
+/* =========================
+   MOBILE PHONES
+   ========================= */
+
+@media (max-width: 599px) {
+
+    :root {
+        --spacing: 16px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 4px 16px;
+    }
+
+    .main-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        padding-block: 40px;
+    }
+
+    .hero p {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    .panel h2 {
+        font-size: 1.3rem;
+    }
+
+    .schedule-table {
+        font-size: 0.85rem;
+    }
+
+    .developer-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .developer-actions .button {
+        width: 100%;
+    }
+
+    .collaboration-list {
+        flex-direction: column;
+    }
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content {
+        flex: auto;
+    }
+
+    .social-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+}
+
+
+/* =========================
+   TABLETS
+   ========================= */
+
+@media (min-width: 600px) {
+
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   DESKTOP
+   ========================= */
+
+@media (min-width: 900px) {
+
+    .stream-grid {
+        grid-template-columns: minmax(0, 1.15fr)
+                               minmax(0, 1fr);
+        align-items: start;
+    }
+
+    .video-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   LARGE DESKTOP
+   ========================= */
+
+@media (min-width: 1400px) {
+
+    .hero {
+        padding-block: 85px;
+    }
+
+    .panel {
+        padding: 28px;
+    }
+
+    .main-nav {
+        gap: 32px;
+    }
+
+}
