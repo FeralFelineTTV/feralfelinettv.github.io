@@ -27,7 +27,8 @@
 
             const image = document.createElement("img");
 
-            image.src = `https://cdn.cloudflare.steamstatic.com/steam/apps/${review.appId}/header.jpg`;
+            image.src = review.image ||
+    `https://cdn.cloudflare.steamstatic.com/steam/apps/${review.appId}/header.jpg`;
 
             image.alt = review.title;
             image.loading = "lazy";
