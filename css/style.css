@@ -502,3 +502,49 @@ main > .container {
     font-weight: 700;
 }
 
+/* =========================
+   YOUTUBE VIDEO LINKS
+   ========================= */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin: 0;
+}
+
+.section-heading a {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.video-card a {
+    display: block;
+    color: var(--text-primary);
+}
+
+.video-card {
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.video-card:hover,
+.video-card:focus-within {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 16px #bc42f533;
+}
+
+.video-card a:focus-visible {
+    outline-offset: -3px;
+}
+
+.video-card:hover h3 {
+    color: var(--accent-secondary);
+}
+
