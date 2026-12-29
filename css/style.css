@@ -442,3 +442,63 @@ main > .container {
         transition: none !important;
     }
 }
+
+/* =========================
+   TWITCH LIVE STATUS
+   ========================= */
+
+.stream-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stream-heading h2 {
+    margin: 0;
+}
+
+.stream-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: #382b48;
+    color: var(--text-secondary);
+}
+
+.stream-status::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.stream-status[data-state="live"] {
+    background: #b91c1c;
+    color: #ffffff;
+    box-shadow: 0 0 12px #ef444455;
+}
+
+.stream-status[data-state="offline"] {
+    background: #302936;
+    color: #d1c8dd;
+}
+
+.stream-player.player-active {
+    display: block;
+    min-height: 300px;
+}
+
+.stream-player > a {
+    padding: 16px;
+    text-align: center;
+    font-weight: 700;
+}
+
