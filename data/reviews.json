@@ -1,0 +1,32 @@
+
+[
+    {
+        "appId": 5413320,
+        "title": "Silver Service",
+        "genre": "Organizing, Cozy, Cleaning",
+        "excerpt": "Lovely cozy cleaning game with a fun twist and more content than you might expect...",
+        "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/5413320"
+    },
+    {
+        "appId": 3859750,
+        "title": "Lawn Care Simulator",
+        "genre": "Casual, Simulation, Relaxing",
+        "excerpt": "One of my top 10 simulation games 10/10!",
+        "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/3859750"
+    },
+    {
+        "appId": 2451010,
+        "title": "Project Hunt",
+        "genre": "Hunting, FPS, Adventure",
+        "excerpt": "Fun Casual Hunting game.",
+        "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/2451010"
+    },
+    {
+        "appId": 1206410,
+        "title": "Kristala",
+        "genre": "Dark Fantasy, Souls-like, Action",
+        "excerpt": "Wonderful souls like Game uses fun combat mechanics and stealth with difficulty modifiers, Oh and your character is a customizable cat.",
+        "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/1206410",
+        "partner": true
+    }
+]
