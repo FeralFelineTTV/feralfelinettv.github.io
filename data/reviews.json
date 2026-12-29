@@ -1,10 +1,12 @@
 
 [
+    
     {
         "appId": 5413320,
         "title": "Silver Service",
         "genre": "Organizing, Cozy, Cleaning",
         "excerpt": "Lovely cozy cleaning game with a fun twist and more content than you might expect...",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5413320/a0d609d41aede195b196130c934d1be59407e8d6/header.jpg?t=1795972884",
         "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/5413320"
     },
     {
@@ -12,8 +14,10 @@
         "title": "Lawn Care Simulator",
         "genre": "Casual, Simulation, Relaxing",
         "excerpt": "One of my top 10 simulation games 10/10!",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3859750/ddd50b20d3ae16f5e21c2f131d247f2f6ffde6ef/header.jpg?t=1787170058",
         "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/3859750"
     },
+
     {
         "appId": 2451010,
         "title": "Project Hunt",
