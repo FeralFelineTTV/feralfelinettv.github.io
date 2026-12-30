@@ -778,3 +778,51 @@ main > .container {
     height: auto;
     margin: 0 auto;
 }
+/* Meet Feral - Character Feature */
+
+.panel.about-section.about-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    padding: 28px;
+}
+
+.about-character {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    filter: drop-shadow(0 0 16px rgba(150, 50, 220, 0.35));
+}
+
+.about-feature .about-content {
+    max-width: 800px;
+    text-align: left;
+}
+
+.about-feature .button {
+    display: inline-flex;
+    width: auto;
+    margin-top: 12px;
+}
+
+/* Mobile About section */
+
+@media (max-width: 650px) {
+    .panel.about-section.about-feature {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .about-character {
+        max-height: 240px;
+    }
+
+    .about-feature .about-content {
+        text-align: center;
+    }
+}
