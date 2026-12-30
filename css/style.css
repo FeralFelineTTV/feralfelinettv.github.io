@@ -711,3 +711,53 @@ main > .container {
 .hero-branded .hero-content p {
     margin: 18px 0 0;
 }
+/* FeralFeline - Branded Hero Banner */
+
+.hero.hero-branded {
+    padding: 24px 0;
+    background: #100c18;
+}
+
+.hero-artwork {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.hero-branded .hero-content h1 {
+    margin: 0;
+}
+
+.hero-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.hero-character {
+    display: block;
+    width: 100%;
+    max-height: 340px;
+    object-fit: contain;
+    margin: 0 auto;
+    filter: drop-shadow(0 0 18px rgba(150, 50, 220, 0.35));
+}
+
+.hero-branded .hero-content p {
+    margin: 18px 0 0;
+}
+
+/* Mobile hero layout */
+
+@media (max-width: 650px) {
+    .hero-artwork {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .hero-character {
+        max-height: 160px;
+    }
+}
