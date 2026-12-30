@@ -19,11 +19,12 @@
     },
 
     {
-        "appId": 2451010,
-        "title": "Project Hunt",
-        "genre": "Hunting, FPS, Adventure",
-        "excerpt": "Fun Casual Hunting game.",
-        "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/2451010"
+    "appId": 2451010,
+    "title": "Project Hunt",
+    "genre": "Hunting, FPS, Adventure",
+    "excerpt": "Fun Casual Hunting game.",
+    "image": "assets/hunt.png",
+    "url": "https://steamcommunity.com/profiles/76561198273484766/recommended/2451010"
     },
     {
         "appId": 1206410,
