@@ -4,6 +4,8 @@
 import json
 import re
 import urllib.request
+import urllib.error
+import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -28,9 +30,35 @@ request = urllib.request.Request(
     headers={"User-Agent": "FeralFelineTTV-Website/1.0"}
 )
 
-with urllib.request.urlopen(request, timeout=30) as response:
-    root = ET.fromstring(response.read())
+MAX_ATTEMPTS = 5
 
+for attempt in range(MAX_ATTEMPTS):
+    try:
+        print(f"Retrieving YouTube feed (attempt {attempt + 1}/{MAX_ATTEMPTS})")
+
+        with urllib.request.urlopen(request, timeout=30) as response:
+            root = ET.fromstring(response.read())
+
+        break
+
+    except urllib.error.HTTPError as error:
+        if error.code not in (500, 502, 503, 504):
+            raise
+
+        if attempt == MAX_ATTEMPTS - 1:
+            raise
+
+        delay = 15 * (2 ** attempt)
+        print(f"YouTube returned HTTP {error.code}. Retrying in {delay} seconds.")
+        time.sleep(delay)
+
+    except (urllib.error.URLError, TimeoutError) as error:
+        if attempt == MAX_ATTEMPTS - 1:
+            raise
+
+        delay = 15 * (2 ** attempt)
+        print(f"Connection failed: {error}. Retrying in {delay} seconds.")
+        time.sleep(delay)
 videos = []
 
 for entry in root.findall("atom:entry", NS):
