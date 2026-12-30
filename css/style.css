@@ -826,3 +826,34 @@ main > .container {
         text-align: center;
     }
 }
+/* Navigation Branding */
+
+.site-header .site-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 12px rgba(170, 60, 230, 0.4);
+}
+
+/* Mobile navigation branding */
+
+@media (max-width: 599px) {
+    .site-header .site-logo {
+        gap: 8px;
+        font-size: clamp(0.9rem, 4vw, 1.15rem);
+    }
+
+    .nav-logo {
+        width: 32px;
+        height: 32px;
+    }
+}
