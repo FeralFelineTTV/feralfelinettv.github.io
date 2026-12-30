@@ -1003,6 +1003,13 @@ a:hover .platform-link-art {
 
     mix-blend-mode: color;
 }
-.stream-grid {
+/* Equal-height stream and schedule panels */
+
+main .stream-grid {
     align-items: stretch;
+}
+
+main .stream-grid > .panel {
+    align-self: stretch;
+    height: auto;
 }
