@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="FeralFeline is a Canadian VTuber and variety
+          streamer exploring Warframe, indie games and more.">
+
+    <meta name="theme-color" content="#100c17">
+
+    <title>FeralFelineTTV | Canadian Variety Streamer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a class="site-logo" href="index.html">
+                FeralFelineTTV
+            </a>
+
+           <button class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-controls="main-nav"
+        aria-expanded="false">
+    <span aria-hidden="true">☰</span>
+    Menu
+</button>
+
+<nav class="main-nav"
+     id="main-nav"
+     aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#videos">Videos</a>
+                <a href="#developers">Developers</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Banner -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>FeralFelineTTV</h1>
+                <p>Canadian VTuber &amp; Variety Streamer</p>
+            </div>
+        </section>
+
+        <div class="container">
+
+            <!-- Stream and Schedule -->
+            <div class="stream-grid">
+
+                <!-- Twitch Player -->
+                <section class="panel stream-panel"
+                         id="stream">
+
+                    <div class="stream-heading">
+    <h2>Watch the Stream</h2>
+
+    <span id="stream-status"
+          class="stream-status"
+          data-state="unknown"
+          role="status">
+        Check Twitch
+    </span>
+</div>
+
+                    <div class="stream-player"
+                         id="twitch-player">
+                        <p>Twitch player coming soon</p>
+                    </div>
+
+                    <a class="button button-primary"
+                       href="https://www.twitch.tv/feralfeline"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Follow on Twitch
+                    </a>
+
+                </section>
+
+                <!-- Stream Schedule -->
+                <section class="panel schedule-panel"
+                         id="schedule">
+
+                    <h2>Stream Schedule</h2>
+
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Day</th>
+                                <th scope="col">Time (ET)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Monday</th>
+                                <td>11 AM – 3 PM</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tuesday</th>
+                                <td>No stream</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    Wednesday – Saturday
+                                </th>
+                                <td>11 AM – 3 PM</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sunday</th>
+                                <td>7 PM – 10 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="monthly-event">
+                        <h3>First Sunday of Every Month</h3>
+                        <p>12-hour stream starting at 11 AM ET</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- Developer Collaborations -->
+            <section class="panel developer-banner"
+                     id="developers">
+
+                <div class="developer-copy">
+
+                    <h2>Game Developers — Let's Collaborate!</h2>
+
+                    <ul class="collaboration-list">
+                        <li>Game reviews</li>
+                        <li>Game showcases</li>
+                        <li>Alpha and beta testing inquiries</li>
+                    </ul>
+
+                </div>
+
+                <div class="developer-actions">
+
+                    <a class="button button-primary"
+                       href="mailto:FeralFelineTTV@outlook.com">
+                        Get in Touch
+                    </a>
+
+                    <a class="button button-outline"
+                       href="https://www.lurkit.com/creator/page/feralfelinettv"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Connect on Lurkit
+                    </a>
+
+                </div>
+
+            </section>
+
+<!-- Featured Game Reviews -->
+<section class="featured-reviews" id="reviews">
+
+    <div class="section-heading">
+        <h2>Featured Game Reviews</h2>
+
+        <a href="https://feralfelinettv.wixsite.com/feralfeline/blank"
+           target="_blank"
+           rel="noopener noreferrer">
+            View All Reviews →
+        </a>
+    </div>
+
+    <div class="review-grid" id="featured-reviews">
+        <p>Loading game reviews...</p>
+    </div>
+
+</section>
+
+            <!-- Latest YouTube Videos -->
+            <section class="latest-videos" id="videos">
+
+               <div class="section-heading">
+    <h2>Latest Adventures</h2>
+
+    <a href="https://www.youtube.com/@feralfeline"
+       target="_blank"
+       rel="noopener noreferrer">
+        View More on YouTube →
+    </a>
+</div>
+                <div class="video-grid" id="youtube-videos">
+
+                    <article class="video-card">
+                        <div class="video-thumbnail placeholder">
+                            Video Preview
+                        </div>
+                        <h3>Latest Upload</h3>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-thumbnail placeholder">
+                            Video Preview
+                        </div>
+                        <h3>Previous Upload</h3>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-thumbnail placeholder">
+                            Video Preview
+                        </div>
+                        <h3>Previous Upload</h3>
+                    </article>
+
+                </div>
+
+            </section>
+
+<!-- Support and Partnerships -->
+<section class="support-section" id="support">
+
+    <h2>Support &amp; Partnerships</h2>
+
+    <div class="support-grid">
+
+        <!-- Ko-fi -->
+        <article class="panel support-card">
+
+            <h3>Support Feral</h3>
+
+            <p>
+                Enjoy the content? Support Feral directly
+                through Ko-fi. Contributions are always
+                appreciated but never expected.
+            </p>
+
+            <a class="button button-outline"
+               href="https://ko-fi.com/feralfeline"
+               target="_blank"
+               rel="noopener noreferrer">
+                Support on Ko-fi
+            </a>
+
+        </article>
+
+        <!-- Extra Life -->
+        <article class="panel support-card">
+
+            <h3>Gaming for a Cause</h3>
+
+            <p class="text-secondary">
+              New fundraising campaign coming soon!
+            </p>
+
+            <a class="button button-outline"
+               href="https://www.extra-life.org/participants/FeralFeline"
+               target="_blank"
+               rel="noopener noreferrer">
+                Support Extra Life
+            </a>
+
+        </article>
+
+        <!-- Kristala Partnership -->
+        <article class="panel support-card">
+
+            <h3>Kristala Partnership</h3>
+
+            <p>
+                Explore the dark fantasy world of Ailur
+                in this feline souls-like adventure.
+            </p>
+
+            <p class="affiliate-disclosure">
+                As a Kristala partner, I receive a small commission on purchases of the game made through this link.
+            </p>
+
+            <a class="button button-primary"
+               href="https://kristala.shop/products/kristala-steam-standard-edition?sca_ref=11449388.GKLKkU7bsM"
+               target="_blank"
+               rel="sponsored noopener noreferrer">
+                Get Kristala
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+            <!-- About Feral -->
+            <section class="panel about-section" id="about">
+
+                <div class="avatar-placeholder">
+                    Avatar
+                </div>
+
+                <div class="about-content">
+
+                    <h2>Meet Feral</h2>
+
+                    <p>
+                        FeralFeline is a Canadian furry VTuber
+                        who enjoys exploring a variety of games,
+                        from Warframe to new and upcoming
+                        indie titles.
+                    </p>
+
+                    <p>
+                        New players are always welcome.
+                        Come hang out and discover your
+                        next adventure!
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="contact">
+
+        <div class="container footer-content">
+
+            
+<nav class="social-links" aria-label="Social links">
+
+    <a href="https://www.twitch.tv/feralfeline"
+       target="_blank"
+       rel="noopener noreferrer">Twitch</a>
+
+    <a href="https://www.youtube.com/@feralfeline"
+       target="_blank"
+       rel="noopener noreferrer">YouTube</a>
+
+    <a href="https://store.steampowered.com/curator/45845559/"
+       target="_blank"
+       rel="noopener noreferrer">Steam Curator</a>
+
+    <a href="https://www.lurkit.com/creator/page/feralfelinettv"
+       target="_blank"
+       rel="noopener noreferrer">Lurkit</a>
+
+    <a href="https://ko-fi.com/feralfeline"
+       target="_blank"
+       rel="noopener noreferrer">Ko-fi</a>
+
+    <a href="mailto:FeralFelineTTV@outlook.com">Contact</a>
+
+</nav>
+
+
+            <p>&copy; 2026 FeralFelineTTV</p>
+
+        </div>
+
+    </footer>
+<script defer src="https://player.twitch.tv/js/embed/v1.js"></script>
+<script defer src="js/twitch.js"></script>
+<script defer src="js/navigation.js"></script>
+<script defer src="js/youtube.js"></script>
+<script defer src="js/reviews.js"></script>    
+</body>
+</html>
