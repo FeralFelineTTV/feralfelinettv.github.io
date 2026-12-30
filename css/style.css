@@ -1003,3 +1003,6 @@ a:hover .platform-link-art {
 
     mix-blend-mode: color;
 }
+.stream-grid {
+    align-items: stretch;
+}
