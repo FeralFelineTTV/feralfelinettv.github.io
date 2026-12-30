@@ -761,3 +761,20 @@ main > .container {
         max-height: 160px;
     }
 }
+/* Full-width hero artwork */
+
+.hero.hero-branded .hero-content {
+    max-width: 1440px;
+}
+
+.hero.hero-branded h1 {
+    width: 100%;
+    max-width: none;
+}
+
+.hero.hero-branded .hero-banner {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0 auto;
+}
